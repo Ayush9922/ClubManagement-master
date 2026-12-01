@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- LPU Official Vibrant Orange & Deep Slate Palette -->
+    <color name="colorPrimary">#F37021</color>
+    <color name="colorPrimaryDark">#C2410C</color>
+    <color name="colorAccent">#1E293B</color>
+    <color name="colorAccentDark">#0F172A</color>
+
+    <color name="buttonColor">#F37021</color>
+    <color name="buttonColorPressed">#D97706</color>
+
+    <color name="backgroundLogin">#F8FAFC</color>
+    <color name="windowBackground">#F8FAFC</color>
+    <color name="backgroundForOtherActivities">#F8FAFC</color>
+    <color name="backgroundForHomePage">#F8FAFC</color>
+    <color name="cardBackground">#FFFFFF</color>
+
+    <color name="textColorInTextView">#0F172A</color>
+    <color name="textColorBlack">#0F172A</color>
+    <color name="blackTextColor">#0F172A</color>
+    <color name="textColorSecondary">#475569</color>
+
+    <color name="headingsBackground">#F37021</color>
+    <color name="hintTextColor">#94A3B8</color>
+    <color name="dividerColor">#E2E8F0</color>
+</resources>
